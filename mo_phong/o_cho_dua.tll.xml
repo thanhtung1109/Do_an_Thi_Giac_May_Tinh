@@ -1,0 +1,20 @@
+<additional>
+    <tlLogic id="center" type="static" programID="custom" offset="0">
+        <phase duration="37" state="gggrrrggrrrr"/>
+        <phase duration="3"  state="yyyrrrggrrrr"/>
+        
+        <phase duration="17" state="rrrrrrgggrrr"/>
+        <phase duration="3"  state="rrrrrryygrrr"/>
+        
+        <phase duration="7"  state="rrrgggrrgrrr"/>
+        <phase duration="3"  state="rrrgggrryrrr"/>
+        
+        <phase duration="5"  state="rrrgggrrrrrr"/>
+        
+        <phase duration="17" state="rrrgggrrrggr"/>
+        <phase duration="3"  state="rrryyyrrrggr"/>
+        
+        <phase duration="22" state="rrrrrrrrrggg"/>
+        <phase duration="3"  state="rrrrrrrrryyy"/>
+    </tlLogic>
+</additional>

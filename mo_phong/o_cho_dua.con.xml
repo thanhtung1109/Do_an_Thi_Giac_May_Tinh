@@ -1,0 +1,74 @@
+<connections>
+    <!-- Connections at N_inner -->
+    <connection from="N_O2I" to="N_bypass_W" fromLane="0" toLane="0"/>
+    <connection from="N_O2I" to="N_I2C" fromLane="1" toLane="0"/>
+    <connection from="N_O2I" to="N_I2C" fromLane="2" toLane="1"/>
+    <connection from="N_O2I" to="N_I2C" fromLane="3" toLane="2"/>
+    <connection from="N_O2I" to="N_I2C" fromLane="4" toLane="3"/>
+    <connection from="E_bypass_N" to="N_I2O" fromLane="0" toLane="0"/>
+    <connection from="N_C2I" to="N_I2O" fromLane="0" toLane="1"/>
+    <connection from="N_C2I" to="N_I2O" fromLane="1" toLane="2"/>
+    <connection from="N_C2I" to="N_I2O" fromLane="2" toLane="3"/>
+    <connection from="N_C2I" to="N_I2O" fromLane="3" toLane="4"/>
+
+    <!-- Connections at W_inner -->
+    <connection from="W_O2I" to="W_bypass_S" fromLane="0" toLane="0"/>
+    <connection from="W_O2I" to="W_I2C" fromLane="1" toLane="0"/>
+    <connection from="W_O2I" to="W_I2C" fromLane="2" toLane="1"/>
+    <connection from="W_O2I" to="W_I2C" fromLane="3" toLane="2"/>
+    <connection from="W_O2I" to="W_I2C" fromLane="4" toLane="3"/>
+    <connection from="N_bypass_W" to="W_I2O" fromLane="0" toLane="0"/>
+    <connection from="W_C2I" to="W_I2O" fromLane="0" toLane="1"/>
+    <connection from="W_C2I" to="W_I2O" fromLane="1" toLane="2"/>
+    <connection from="W_C2I" to="W_I2O" fromLane="2" toLane="3"/>
+    <connection from="W_C2I" to="W_I2O" fromLane="3" toLane="4"/>
+
+    <!-- Connections at S_inner -->
+    <connection from="S_O2I" to="S_bypass_E" fromLane="0" toLane="0"/>
+    <connection from="S_O2I" to="S_I2C" fromLane="1" toLane="0"/>
+    <connection from="S_O2I" to="S_I2C" fromLane="2" toLane="1"/>
+    <connection from="S_O2I" to="S_I2C" fromLane="3" toLane="2"/>
+    <connection from="S_O2I" to="S_I2C" fromLane="4" toLane="3"/>
+    <connection from="W_bypass_S" to="S_I2O" fromLane="0" toLane="0"/>
+    <connection from="S_C2I" to="S_I2O" fromLane="0" toLane="1"/>
+    <connection from="S_C2I" to="S_I2O" fromLane="1" toLane="2"/>
+    <connection from="S_C2I" to="S_I2O" fromLane="2" toLane="3"/>
+    <connection from="S_C2I" to="S_I2O" fromLane="3" toLane="4"/>
+
+    <!-- Connections at E_inner -->
+    <connection from="E_O2I" to="E_bypass_N" fromLane="0" toLane="0"/>
+    <connection from="E_O2I" to="E_I2C" fromLane="1" toLane="0"/>
+    <connection from="E_O2I" to="E_I2C" fromLane="2" toLane="1"/>
+    <connection from="E_O2I" to="E_I2C" fromLane="3" toLane="2"/>
+    <connection from="E_O2I" to="E_I2C" fromLane="4" toLane="3"/>
+    <connection from="S_bypass_E" to="E_I2O" fromLane="0" toLane="0"/>
+    <connection from="E_C2I" to="E_I2O" fromLane="0" toLane="1"/>
+    <connection from="E_C2I" to="E_I2O" fromLane="1" toLane="2"/>
+    <connection from="E_C2I" to="E_I2O" fromLane="2" toLane="3"/>
+    <connection from="E_C2I" to="E_I2O" fromLane="3" toLane="4"/>
+
+    <!-- Connections at center traffic light -->
+    <!-- From N -->
+    <connection from="N_I2C" to="S_C2I" fromLane="0" toLane="0"/>
+    <connection from="N_I2C" to="S_C2I" fromLane="1" toLane="1"/>
+    <connection from="N_I2C" to="S_C2I" fromLane="2" toLane="2"/>
+    <connection from="N_I2C" to="E_C2I" fromLane="3" toLane="3"/> <!-- Left turn -->
+    
+    <!-- From W -->
+    <connection from="W_I2C" to="E_C2I" fromLane="0" toLane="0"/>
+    <connection from="W_I2C" to="E_C2I" fromLane="1" toLane="1"/>
+    <connection from="W_I2C" to="E_C2I" fromLane="2" toLane="2"/>
+    <connection from="W_I2C" to="N_C2I" fromLane="3" toLane="3"/> <!-- Left turn -->
+
+    <!-- From S -->
+    <connection from="S_I2C" to="N_C2I" fromLane="0" toLane="0"/>
+    <connection from="S_I2C" to="N_C2I" fromLane="1" toLane="1"/>
+    <connection from="S_I2C" to="N_C2I" fromLane="2" toLane="2"/>
+    <connection from="S_I2C" to="N_C2I" fromLane="3" toLane="3"/> <!-- Straight only -->
+
+    <!-- From E -->
+    <connection from="E_I2C" to="W_C2I" fromLane="0" toLane="0"/>
+    <connection from="E_I2C" to="W_C2I" fromLane="1" toLane="1"/>
+    <connection from="E_I2C" to="W_C2I" fromLane="2" toLane="2"/>
+    <connection from="E_I2C" to="W_C2I" fromLane="3" toLane="3"/> <!-- Straight only -->
+</connections>

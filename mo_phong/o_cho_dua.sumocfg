@@ -1,0 +1,12 @@
+<configuration>
+    <input>
+        <net-file value="o_cho_dua.net.xml"/>
+        <route-files value="routes.rou.xml"/>
+    </input>
+    <processing>
+        <lateral-resolution value="0.8"/>
+    </processing>
+    <time>
+        <begin value="0"/>
+    </time>
+</configuration>

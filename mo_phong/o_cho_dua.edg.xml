@@ -1,0 +1,31 @@
+<edges>
+    <!-- Outer to Inner (5 lanes) -->
+    <edge id="N_O2I" from="N_outer" to="N_inner" numLanes="5" speed="13.89" width="3.5" name="Xa_Dan"/>
+    <edge id="S_O2I" from="S_outer" to="S_inner" numLanes="5" speed="13.89" width="3.5" name="O_Cho_Dua"/>
+    <edge id="E_O2I" from="E_outer" to="E_inner" numLanes="5" speed="13.89" width="3.5" name="Nguyen_Luong_Bang"/>
+    <edge id="W_O2I" from="W_outer" to="W_inner" numLanes="5" speed="13.89" width="3.5" name="Ton_Duc_Thang"/>
+
+    <!-- Inner to Outer (5 lanes) -->
+    <edge id="N_I2O" from="N_inner" to="N_outer" numLanes="5" speed="13.89" width="3.5" name="Xa_Dan"/>
+    <edge id="S_I2O" from="S_inner" to="S_outer" numLanes="5" speed="13.89" width="3.5" name="O_Cho_Dua"/>
+    <edge id="E_I2O" from="E_inner" to="E_outer" numLanes="5" speed="13.89" width="3.5" name="Nguyen_Luong_Bang"/>
+    <edge id="W_I2O" from="W_inner" to="W_outer" numLanes="5" speed="13.89" width="3.5" name="Ton_Duc_Thang"/>
+
+    <!-- Inner to Center (4 lanes) -->
+    <edge id="N_I2C" from="N_inner" to="center" numLanes="4" speed="13.89" width="3.5" name="Xa_Dan_inner"/>
+    <edge id="S_I2C" from="S_inner" to="center" numLanes="4" speed="13.89" width="3.5" name="O_Cho_Dua_inner"/>
+    <edge id="E_I2C" from="E_inner" to="center" numLanes="4" speed="13.89" width="3.5" name="Nguyen_Luong_Bang_inner"/>
+    <edge id="W_I2C" from="W_inner" to="center" numLanes="4" speed="13.89" width="3.5" name="Ton_Duc_Thang_inner"/>
+
+    <!-- Center to Inner (4 lanes) -->
+    <edge id="N_C2I" from="center" to="N_inner" numLanes="4" speed="13.89" width="3.5" name="Xa_Dan_inner"/>
+    <edge id="S_C2I" from="center" to="S_inner" numLanes="4" speed="13.89" width="3.5" name="O_Cho_Dua_inner"/>
+    <edge id="E_C2I" from="center" to="E_inner" numLanes="4" speed="13.89" width="3.5" name="Nguyen_Luong_Bang_inner"/>
+    <edge id="W_C2I" from="center" to="W_inner" numLanes="4" speed="13.89" width="3.5" name="Ton_Duc_Thang_inner"/>
+
+    <!-- Bypass edges (1 lane) -->
+    <edge id="N_bypass_W" from="N_inner" to="W_inner" numLanes="1" speed="13.89" width="3.5" name="Bypass_N2W"/>
+    <edge id="W_bypass_S" from="W_inner" to="S_inner" numLanes="1" speed="13.89" width="3.5" name="Bypass_W2S"/>
+    <edge id="S_bypass_E" from="S_inner" to="E_inner" numLanes="1" speed="13.89" width="3.5" name="Bypass_S2E"/>
+    <edge id="E_bypass_N" from="E_inner" to="N_inner" numLanes="1" speed="13.89" width="3.5" name="Bypass_E2N"/>
+</edges>
